@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+numpy
+matplotlib
+tiktoken
+nltk
+gensim
+tqdm
+jupyterlab
+requests
+seaborn
